@@ -7290,6 +7290,17 @@
     1611076916
   ],
   [
+    "18940e384e4940aa81c8666a05bb889f",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Brysko Bundle",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
+  ],
+  [
     "18a6be91adde4286849d7ad6320a014a",
     "cbbb7e8728a3476f97e44f3856c3cb13",
     "Orbit DLC",
@@ -18273,6 +18284,17 @@
     1607648830
   ],
   [
+    "403217f3b28e445c8988dddec312c7cb",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Accessories Pack",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
+  ],
+  [
     "4034065bd2a646fd8a9ff0884a7ece6a",
     "a8f9fb4a881e47b489715f18f7d08e2f",
     "CobblerDevAudience",
@@ -18595,6 +18617,17 @@
     "Epic Games",
     1781799988,
     1781799990
+  ],
+  [
+    "41287af66f9a4c47b6db5918c0646d61",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime Access - Complete Pack",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
   ],
   [
     "4131a4e32c0f48a6b3d648d5dd1761cd",
@@ -19676,6 +19709,18 @@
     1661891731
   ],
   [
+    "449af86183324200820bff74e07011f1",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Accessories Pack_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
+  ],
+  [
     "44b8e8f4413e40e4b811589a655769f9",
     "fn",
     "FortniteDevPlaytestV_DelMarContent",
@@ -20235,11 +20280,11 @@
     "fn",
     "FortniteFuzzy_JunoContent",
     [
-      "applications"
+      "hidden"
     ],
     "Epic Games",
     1780331224,
-    1780331227
+    1796230564
   ],
   [
     "466df77858c44b3eb5ea797835b96d62",
@@ -27832,6 +27877,18 @@
     1789111498
   ],
   [
+    "5f1c4547700e4abe908c3cff4563574a",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime Access - Complete Pack_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
+  ],
+  [
     "5f40c0a408c64f3abae258af78cdb0b7",
     "rosemallow",
     "Rosemallow12",
@@ -28490,6 +28547,18 @@
     "Unit 2 Games",
     1605271124,
     1623852024
+  ],
+  [
+    "61401cc8b3a347819eb9a3ddffa733db",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Weapons Pack_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
   ],
   [
     "6154f8d94c6b462eb0775d022cda9ab7",
@@ -31764,6 +31833,17 @@
     1641487242
   ],
   [
+    "6d6365b330d04365accb6f412138a21f",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Complete Collection",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
+  ],
+  [
     "6d89f86a30144504ae2f9a5ca8a76aa2",
     "fn",
     "FortniteDevPlaytestR_JunoContent",
@@ -34057,6 +34137,18 @@
     1611959258
   ],
   [
+    "74f5a0405e5d45e7923239a53c63911e",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Brysko Bundle_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
+  ],
+  [
     "750904b30881475da1cdc4aa8ca94a52",
     "fn",
     "FortniteCarbon_JunoContent",
@@ -34163,6 +34255,17 @@
     "Square Enix (Japan)",
     1602851729,
     1616629899
+  ],
+  [
+    "755e3b8fafd942baac8dbff4a0941e21",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Prime Pack",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
   ],
   [
     "757dcc774bbd4af1b71c450dd9e9159f",
@@ -37546,12 +37649,11 @@
     "fn",
     "FortniteFuzzy_StWContent",
     [
-      "addons",
-      "applications"
+      "hidden"
     ],
     "Epic Games",
     1779123704,
-    1779480899
+    1796230547
   ],
   [
     "816162090138489e93503b75c4a61e64",
@@ -39199,6 +39301,17 @@
     "Snapshot Games",
     1573588238,
     1607648830
+  ],
+  [
+    "86e025e0eda54c599a91d7d634721ab9",
+    "fn",
+    "FortniteForget_JunoContent",
+    [
+      "applications"
+    ],
+    "Epic Games",
+    1796172565,
+    1796172565
   ],
   [
     "870de33f6411430ca568fde324071ce7",
@@ -43617,6 +43730,18 @@
     1557757068
   ],
   [
+    "971c217c775443508f25dcb120b74374",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Complete Collection_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
+  ],
+  [
     "971dba3233f54a80956bfafcdc295b07",
     "fn",
     "Frozen legends",
@@ -45183,6 +45308,18 @@
     "Dragonest Game",
     1741157988,
     1789111498
+  ],
+  [
+    "9c1592931a964c9b8f7dd97ba2d9e2e0",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Arsenal Bundle_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143295,
+    1796143295
   ],
   [
     "9c27eedb5cd1412c9cdba4182a742140",
@@ -58439,6 +58576,17 @@
     1596841794
   ],
   [
+    "c966b4fe24fe4f8597d68d3ef86b24f9",
+    "fn",
+    "FortniteForget_StWContent",
+    [
+      "applications"
+    ],
+    "Epic Games",
+    1796172565,
+    1796172565
+  ],
+  [
     "c96ee6ac7e074ff894a3c7c1e94c14b2",
     "lotus",
     "Oxygen Not Included: The Bionic Booster Pack",
@@ -59596,6 +59744,17 @@
     "Playdead",
     1711214054,
     1768398064
+  ],
+  [
+    "cddf4fbfd3914e878ca05ad13f937679",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Tau Arsenal Bundle",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
   ],
   [
     "cdef0c15709b4d549ce2bd488801478f",
@@ -61630,6 +61789,17 @@
     "NCSoft",
     1601077314,
     1611242876
+  ],
+  [
+    "d47f89d9bec743179c9b424fb600e286",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Weapons Pack",
+    [
+      "addons"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143294
   ],
   [
     "d4898296b73d47deac6ee47271ead1e3",
@@ -67160,6 +67330,18 @@
     "Butterscotch Shenanigans",
     1584389632,
     1588258388
+  ],
+  [
+    "e6464ba95eb74b4eb592f49e5a1ef38a",
+    "244aaaa06bfa49d088205b13b9d2d115",
+    "Warframe: Kullervo Prime - Prime Pack_AddonAudience",
+    [
+      "audience",
+      "public"
+    ],
+    "Digital Extremes",
+    1796143294,
+    1796143295
   ],
   [
     "e6480d281bbd43baa46524595c414099",
