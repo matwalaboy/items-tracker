@@ -11,7 +11,7 @@
   "namespace": "fn",
   "status": "ACTIVE",
   "creationDate": "2026-06-01T16:27:24.053Z",
-  "lastModifiedDate": "2026-12-08T08:05:37.825Z",
+  "lastModifiedDate": "2026-12-15T15:56:36.185Z",
   "customAttributes": {
     "remove_for_account_deprovision": {
       "type": "STRING",
