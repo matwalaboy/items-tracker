@@ -24,7 +24,7 @@
   "namespace": "amaranth",
   "status": "ACTIVE",
   "creationDate": "2019-03-18T03:58:41.206Z",
-  "lastModifiedDate": "2026-12-16T03:03:09.163Z",
+  "lastModifiedDate": "2026-12-18T21:05:29.285Z",
   "customAttributes": {
     "SupportedPlatforms": {
       "type": "STRING",
@@ -43,6 +43,5 @@
   "endOfSupport": false,
   "esrbGameRatingValue": "TEEN",
   "ageGatings": {},
-  "applicationId": "",
   "unsearchable": false
 }
